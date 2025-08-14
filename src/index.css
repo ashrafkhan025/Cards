@@ -1,0 +1,15 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  height: 5vh;
+  display:flex;
+  
+  justify-content: center;
+  
+  background-color: rgb(106, 92, 92);
+  color: white;
+  font-size: 2rem;
+}

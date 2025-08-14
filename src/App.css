@@ -1,0 +1,8 @@
+.container {
+  display: flex;
+  flex-direction: row;  /* cards in a row */
+  gap: 20px;            /* space between cards */
+  justify-content: center; /* center them horizontally */
+  flex-wrap: nowrap;    /* don't let them wrap to next line */
+}
+
